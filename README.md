@@ -1,12 +1,13 @@
 # Commerce Operations Lab
 
-**从 0 到 1：邮件审批、Amazon 订单、物流编排与 ERP 对账的离线工程作品。**
+<img src="assets/readme/hero.svg" width="100%" alt="Commerce Operations Lab，离线运营演示与商品刊登验收流程">
 
 [![CI](https://github.com/LUCIENIN/commerce-operations-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/LUCIENIN/commerce-operations-lab/actions/workflows/ci.yml)
 
-运营中最难的不是调用一次接口，而是回答：这封邮件是否获得许可？分页是否完整？标签是否对应正确订单？状态不确定时可否重试？同一结算中的两笔交易是否真的存在因果关系？
+这套离线演示用虚构记录复现邮件审批、订单分页、物流状态和 ERP 结算匹配。可以运行完整流程，也可以拿验收清单检查自己的运营记录。
 
-本项目将真实工作流中观察到的这些问题重新建模为一个**可运行、可测试、无业务数据**的模块化作品。公开代码由 AI 辅助重新编写；没有复制生产源代码或历史。作者：[LUCIENIN](https://github.com/LUCIENIN)。它是工程设计与验证的演示，不代表公开了整个生产 ERP，也不把生产代码存在等同于本次已验证线上运行。
+- [商品刊登与广告漏斗验收](docs/acceptance-workflows.md) · 从提交回执查到规格可售，从购买按钮事件查到去重订单。
+- [完整示例输出](docs/demo-output.json) · 查看审批、模拟发货与结算分组的 JSON 结果。
 
 ## 30 秒运行
 

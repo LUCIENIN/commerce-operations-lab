@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title desc">
+  <title id="title">Commerce Operations Lab</title>
+  <desc id="desc">Offline commerce workflows illustrated by a listing moving from submission through review to confirmed availability.</desc>
+  <rect width="1200" height="344" rx="22" fill="#122824"/>
+  <path d="M64 84H1136M64 269H1136" stroke="#668980"/>
+  <g font-family="Menlo, monospace" font-size="20" letter-spacing="3" fill="#a7d6be">
+    <text x="64" y="61">PYTHON / OFFLINE</text>
+    <text x="64" y="307">SYNTHETIC DATA</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700" font-size="67" fill="#f8f4e8">
+    <text x="60" y="161">Commerce</text>
+    <text x="60" y="232">Operations Lab</text>
+  </g>
+  <g transform="translate(753 108)" font-family="Menlo, monospace" font-size="28" fill="#f8f4e8">
+    <path d="M12 16V132" stroke="#a7d6be" stroke-width="2"/>
+    <circle cx="12" cy="16" r="7" fill="#a7d6be"/>
+    <circle cx="12" cy="74" r="7" fill="#a7d6be"/>
+    <circle cx="12" cy="132" r="8" fill="#f1c27b"/>
+    <text x="39" y="25">Submitted</text>
+    <text x="39" y="83">Under review</text>
+    <text x="39" y="141" fill="#f1c27b">Availability checked</text>
+  </g>
+</svg>
